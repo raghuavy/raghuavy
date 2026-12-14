@@ -33,8 +33,8 @@ These are team projects. Repository histories credit the people who build them.
 | Arithmetic experiments | [Parallel matrix multiplier](https://github.com/raghuavy/Matrix_mult) · [Earlier systolic implementation — archived](https://github.com/raghuavy/systolic_arrays_matrix_mult) · [Club systolic project](https://github.com/Stone-Arch-Silicon/Mat_Mul_Systolic_Arrays) |
 | Numerical formats | [Posit8 Lab — project setup](https://github.com/raghuavy/posit8-lab) · [8-bit posit codec documentation](https://github.com/Stone-Arch-Silicon/8-Bit_Posit) · [Interactive posit lab in my portfolio](https://raghuavy.github.io/work.html#posit) |
 | Learning and exploration | [CUDA exercises](https://github.com/raghuavy/cuda_documentation_self_ref) · [Verilog practice](https://github.com/raghuavy/verilog_training) |
-| Embedded systems | [EE2361 final project](https://github.com/raghuavy/EE2361-final) · [SkyLab collaboration fork](https://github.com/raghuavy/SkyLab) |
-| Scientific computing | [GW-NN experiments](https://github.com/raghuavy/GW-NN) · [Neutrino energy-estimation fork](https://github.com/raghuavy/transformer_EE) · [Aframe research fork](https://github.com/raghuavy/aframe) |
+| Embedded systems | [EE2361 final project](https://github.com/raghuavy/EE2361-final) · [SkyLab collaboration](https://github.com/Samepia1/SkyLab) |
+| Scientific computing | [GW-NN experiments](https://github.com/raghuavy/GW-NN) · [Neutrino energy-estimation](https://github.com/joshuabarrow221/transformer_EE) · [Aframe research](https://github.com/ML4GW/aframe) |
 | Community software | [UMN Sri Lankan Students' Association site](https://github.com/raghuavy/SLSA) |
 
 The featured projects above are the best entry points; this directory shows the broader experiments and collaborations behind them.
